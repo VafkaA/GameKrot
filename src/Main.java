@@ -30,9 +30,7 @@ public class Main {
         Random r = new Random();
         Scanner sc = new Scanner(System.in);
         Game[][] userField, krotField;
-        Player activePlayer, winner;
-        activePlayer = Player.USER;
-        winner = Player.INITALL;
+        Player activePlayer = Player.USER;
         int fieldSize = 0;
         System.out.println("Введите размер поля: ");
         do {
